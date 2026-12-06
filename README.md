@@ -68,4 +68,10 @@ nothing from the old version is left, and exports a PDF — instead of hand-edit
 Interested in using it or in a demo — open an issue in this repository or write on X:
 [@Vasiliypvm3b](https://x.com/Vasiliypvm3b).
 
+## Disclaimer
+
+This is a non-commercial educational project.
+LibreOffice is a trademark of The Document Foundation. This project is not affiliated with, endorsed by or sponsored by The Document Foundation;
+the name is mentioned only to describe compatibility.
+
 © 2026 vf-engineering. All rights reserved.
