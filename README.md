@@ -52,6 +52,12 @@ nothing from the old version is left, and exports a PDF — instead of hand-edit
 4. Figures come from CAD, for example from [kompas-local](https://github.com/vf-engineering/kompas-local).
 5. `odt_pdf` + `odt_preview` to look at the pages.
 
+## Requirements
+
+- Windows with LibreOffice installed
+- Python 3.11+
+- any MCP client: Claude Code, Claude Desktop, Cursor, Cline, …
+
 ## Related projects
 
 - [kompas-local](https://github.com/vf-engineering/kompas-local) — AI builds 3D parts and drawings in KOMPAS-3D
